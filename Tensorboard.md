@@ -1,0 +1,57 @@
+# DCAD
+
+QP=42
+
+<img width="985" alt="image" src="https://user-images.githubusercontent.com/34084019/170168848-d4ffd7da-00a9-4ea9-911d-c5db53104953.png">
+
+QP=37
+
+<img width="985" alt="image" src="https://user-images.githubusercontent.com/34084019/170169277-1f40fca0-16c2-4bc0-ad6e-e6a2de754c65.png">
+
+QP=32
+
+<img width="985" alt="image" src="https://user-images.githubusercontent.com/34084019/170167327-b3049f80-9210-4436-a62c-6979db31d703.png">
+
+QP=27
+
+<img width="985" alt="image" src="https://user-images.githubusercontent.com/34084019/170167009-efec460e-8173-4ba0-b698-93b6346b4a64.png">
+
+QF=50
+
+<img width="985" alt="image" src="https://user-images.githubusercontent.com/34084019/170169666-2f157dac-7ca3-4b55-8ff6-809d0e49c4a0.png">
+
+QF=40
+
+<img width="985" alt="image" src="https://user-images.githubusercontent.com/34084019/170442445-0966c92d-698f-4624-a352-3c085ed59edb.png">
+
+QF=30
+
+<img width="985" alt="image" src="https://user-images.githubusercontent.com/34084019/170169869-bcc25f03-0cb5-4273-9723-3bf8ea216829.png">
+
+QF=20
+
+<img width="985" alt="image" src="https://user-images.githubusercontent.com/34084019/170169850-b0ff06ba-bd3e-42fb-a8ef-ee058823478c.png">
+
+# DnCNN
+
+QP=42
+
+QP=37
+
+<img width="985" alt="image" src="https://user-images.githubusercontent.com/34084019/170167711-02a6bd1a-31e9-44bb-a3af-8f9054160be8.png">
+
+QP=32
+
+QP=27
+
+<img width="985" alt="image" src="https://user-images.githubusercontent.com/34084019/170167600-f22d3036-adbc-427e-8b01-65b43d1c4076.png">
+
+QF=50
+
+<img width="985" alt="image" src="https://user-images.githubusercontent.com/34084019/170169977-374677c2-9037-4809-b861-ca9f7328c0da.png">
+
+QF=40
+
+QF=30
+
+QF=20
