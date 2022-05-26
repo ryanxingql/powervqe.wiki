@@ -1,4 +1,4 @@
-# DCAD
+# DCAD on the DIV2K dataset
 
 ## QP=42
 
@@ -32,7 +32,7 @@
 
 <img width="985" alt="image" src="https://user-images.githubusercontent.com/34084019/170169850-b0ff06ba-bd3e-42fb-a8ef-ee058823478c.png">
 
-# DnCNN
+# DnCNN on the DIV2K dataset
 
 ## QP=42
 
