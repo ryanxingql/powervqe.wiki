@@ -44,7 +44,7 @@
 
 ## QP=32
 
-<img width="985" alt="image" src="https://user-images.githubusercontent.com/34084019/170643886-d28d093c-05a3-460f-a922-32972b06cf81.png">
+<img width="985" alt="image" src="https://user-images.githubusercontent.com/34084019/170901344-00c482a0-400a-432a-a522-39f626897ccb.png">
 
 ## QP=27
 
