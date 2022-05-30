@@ -36,6 +36,8 @@
 
 ## QP=42
 
+<img width="985" alt="image" src="https://user-images.githubusercontent.com/34084019/170901028-6047090a-5131-440e-b801-739aeee81f19.png">
+
 ## QP=37
 
 <img width="985" alt="image" src="https://user-images.githubusercontent.com/34084019/170167711-02a6bd1a-31e9-44bb-a3af-8f9054160be8.png">
@@ -55,6 +57,8 @@
 ## QF=40
 
 ## QF=30
+
+<img width="985" alt="image" src="https://user-images.githubusercontent.com/34084019/170900926-03e334e4-f6d4-493b-9cc6-c2b7993d1a0b.png">
 
 ## QF=20
 
