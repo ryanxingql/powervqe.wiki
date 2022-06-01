@@ -1,3 +1,9 @@
+# AR-CNN on the DIV2K dataset
+
+## QF=50
+
+<img width="985" alt="image" src="https://user-images.githubusercontent.com/34084019/171311841-b846dd07-feb3-4834-96e1-f9f73eec2981.png">
+
 # DCAD on the DIV2K dataset
 
 ## QP=42
