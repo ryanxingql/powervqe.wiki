@@ -62,6 +62,8 @@
 
 ## QF=40
 
+<img width="985" alt="image" src="https://user-images.githubusercontent.com/34084019/171544591-a9134963-5ea9-4976-ac92-7809b4681530.png">
+
 ## QF=30
 
 <img width="985" alt="image" src="https://user-images.githubusercontent.com/34084019/170900926-03e334e4-f6d4-493b-9cc6-c2b7993d1a0b.png">
