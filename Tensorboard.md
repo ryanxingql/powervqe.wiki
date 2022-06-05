@@ -4,6 +4,10 @@
 
 <img width="985" alt="image" src="https://user-images.githubusercontent.com/34084019/171311841-b846dd07-feb3-4834-96e1-f9f73eec2981.png">
 
+## QF=20
+
+<img width="985" alt="image" src="https://user-images.githubusercontent.com/34084019/172031312-c15d02da-2174-4d41-9d3a-4bb920dabb0e.png">
+
 # DCAD on the DIV2K dataset
 
 ## QP=42
