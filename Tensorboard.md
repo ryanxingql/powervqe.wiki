@@ -8,6 +8,12 @@
 
 <img width="985" alt="image" src="https://user-images.githubusercontent.com/34084019/172031312-c15d02da-2174-4d41-9d3a-4bb920dabb0e.png">
 
+# CBDNet on the DIV2K dataset
+
+## QF=50
+
+<img width="985" alt="image" src="https://user-images.githubusercontent.com/34084019/172081168-b5339258-a632-4779-aee6-31be6cc95ed2.png">
+
 # DCAD on the DIV2K dataset
 
 ## QP=42
