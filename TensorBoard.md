@@ -6,7 +6,7 @@
 
 ## BasicVSR++
 
-I forgot to record the validation PSNR on the TensorBoard. Please refer to the log file.
+I forgot to record the validation PSNR of BasicVSR++ on the TensorBoard. Please refer to the log file.
 
 ![image](https://user-images.githubusercontent.com/34084019/172867564-3e8f15d7-fb99-43fe-b184-223b9156cee3.png)
 
@@ -132,13 +132,13 @@ I am working on it.
 
 <img width="985" alt="image" src="https://user-images.githubusercontent.com/34084019/170608172-3ba01bce-5433-439a-be41-2940400cf383.png">
 
-# RBQE on the DIV2K dataset
+## RBQE
 
 ### QF=50
 
 <img width="985" alt="image" src="https://user-images.githubusercontent.com/34084019/172763919-9e2effa2-3cd9-459f-aa4e-4fc4d2793ee6.png">
 
-# RDN
+## RDN
 
 ### QF=50
 
