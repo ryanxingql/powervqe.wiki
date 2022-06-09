@@ -88,6 +88,14 @@
 
 <img width="985" alt="image" src="https://user-images.githubusercontent.com/34084019/171545004-e6962237-b796-44c2-a9e3-913aa10f06e8.png">
 
+## QF=40
+
+<img width="985" alt="image" src="https://user-images.githubusercontent.com/34084019/172763710-1a65154a-2ec4-449e-b478-1d104010ca0c.png">
+
+## QF=30
+
+<img width="985" alt="image" src="https://user-images.githubusercontent.com/34084019/172763747-38bb9a2f-295f-41d8-81ad-510402e0e838.png">
+
 ## QF=20
 
 <img width="985" alt="image" src="https://user-images.githubusercontent.com/34084019/172107730-1c630d20-ce69-4683-ab08-3c06d476255e.png">
