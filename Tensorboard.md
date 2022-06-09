@@ -14,6 +14,10 @@
 
 <img width="985" alt="image" src="https://user-images.githubusercontent.com/34084019/172081168-b5339258-a632-4779-aee6-31be6cc95ed2.png">
 
+## QF=20
+
+<img width="985" alt="image" src="https://user-images.githubusercontent.com/34084019/172763846-01bfa634-8328-4188-817a-f97b3dda04b1.png">
+
 # DCAD on the DIV2K dataset
 
 ## QP=42
@@ -81,6 +85,12 @@
 ## QF=20
 
 <img width="985" alt="image" src="https://user-images.githubusercontent.com/34084019/170608172-3ba01bce-5433-439a-be41-2940400cf383.png">
+
+# RBQE on the DIV2K dataset
+
+## QF=50
+
+<img width="985" alt="image" src="https://user-images.githubusercontent.com/34084019/172763919-9e2effa2-3cd9-459f-aa4e-4fc4d2793ee6.png">
 
 # RDN on the DIV2K dataset
 
