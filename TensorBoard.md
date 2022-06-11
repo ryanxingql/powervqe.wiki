@@ -142,6 +142,10 @@ I am working on it.
 
 <img width="985" alt="image" src="https://user-images.githubusercontent.com/34084019/172763919-9e2effa2-3cd9-459f-aa4e-4fc4d2793ee6.png">
 
+### QF=20
+
+<img width="973" alt="image" src="https://user-images.githubusercontent.com/34084019/173188872-d890d6fe-35d4-4abe-a8fc-660033f4c4ae.png">
+
 ## RDN
 
 ### QF=50
