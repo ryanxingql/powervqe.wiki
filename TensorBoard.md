@@ -60,6 +60,10 @@ I am working on it.
 
 <img width="985" alt="image" src="https://user-images.githubusercontent.com/34084019/172081168-b5339258-a632-4779-aee6-31be6cc95ed2.png">
 
+### QF=30
+
+<img width="980" alt="image" src="https://user-images.githubusercontent.com/34084019/173175180-411ee4ad-831e-478a-ab3e-a0a6e32d11fd.png">
+
 ### QF=20
 
 <img width="985" alt="image" src="https://user-images.githubusercontent.com/34084019/172763846-01bfa634-8328-4188-817a-f97b3dda04b1.png">
