@@ -46,6 +46,10 @@ I am working on it.
 
 <img width="985" alt="image" src="https://user-images.githubusercontent.com/34084019/171311841-b846dd07-feb3-4834-96e1-f9f73eec2981.png">
 
+### QF=40
+
+<img width="973" alt="image" src="https://user-images.githubusercontent.com/34084019/173191264-85653230-5464-42c1-98b8-a584251fd94e.png">
+
 ### QF=30
 
 <img width="985" alt="image" src="https://user-images.githubusercontent.com/34084019/172764489-29975efb-edc2-4e71-b52d-387535d45cd6.png">
