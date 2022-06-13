@@ -64,6 +64,10 @@ I am working on it.
 
 <img width="985" alt="image" src="https://user-images.githubusercontent.com/34084019/172081168-b5339258-a632-4779-aee6-31be6cc95ed2.png">
 
+### QF=40
+
+<img width="973" alt="image" src="https://user-images.githubusercontent.com/34084019/173262237-2ebb92a4-894e-470b-aea7-a721d9ff8f84.png">
+
 ### QF=30
 
 <img width="980" alt="image" src="https://user-images.githubusercontent.com/34084019/173175180-411ee4ad-831e-478a-ab3e-a0a6e32d11fd.png">
@@ -151,6 +155,10 @@ I am working on it.
 <img width="973" alt="image" src="https://user-images.githubusercontent.com/34084019/173188872-d890d6fe-35d4-4abe-a8fc-660033f4c4ae.png">
 
 ## RDN
+
+### QP=37
+
+<img width="973" alt="image" src="https://user-images.githubusercontent.com/34084019/173262554-0eeb5fb8-c810-4a08-8e81-d4a56b1812ac.png">
 
 ### QF=50
 
