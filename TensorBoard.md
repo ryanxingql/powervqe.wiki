@@ -64,6 +64,10 @@ I am working on it.
 
 ## CBDNet
 
+### QP=37
+
+<img width="987" alt="image" src="https://user-images.githubusercontent.com/34084019/174270032-e55ed0d1-2a84-461d-9339-74b10f4575d4.png">
+
 ### QF=50
 
 <img width="985" alt="image" src="https://user-images.githubusercontent.com/34084019/172081168-b5339258-a632-4779-aee6-31be6cc95ed2.png">
