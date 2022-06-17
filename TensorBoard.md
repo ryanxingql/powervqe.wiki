@@ -164,6 +164,10 @@ I am working on it.
 
 <img width="973" alt="image" src="https://user-images.githubusercontent.com/34084019/173262554-0eeb5fb8-c810-4a08-8e81-d4a56b1812ac.png">
 
+### QP=32
+
+<img width="987" alt="image" src="https://user-images.githubusercontent.com/34084019/174214969-8c57b32f-22c1-401e-81db-19c4d5858e6c.png">
+
 ### QP=27
 
 <img width="973" alt="image" src="https://user-images.githubusercontent.com/34084019/173720457-a1e69584-ea31-472e-9ad3-00be8a511d8b.png">
