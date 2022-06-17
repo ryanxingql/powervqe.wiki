@@ -42,6 +42,10 @@ I am working on it.
 
 ## AR-CNN
 
+### QP=37
+
+<img width="987" alt="image" src="https://user-images.githubusercontent.com/34084019/174227327-30d34dc5-3782-4688-9091-602233a3d4d9.png">
+
 ### QF=50
 
 <img width="985" alt="image" src="https://user-images.githubusercontent.com/34084019/171311841-b846dd07-feb3-4834-96e1-f9f73eec2981.png">
