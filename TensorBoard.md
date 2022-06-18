@@ -158,6 +158,10 @@ I am working on it.
 
 <img width="985" alt="image" src="https://user-images.githubusercontent.com/34084019/172763919-9e2effa2-3cd9-459f-aa4e-4fc4d2793ee6.png">
 
+### QF=40
+
+<img width="987" alt="image" src="https://user-images.githubusercontent.com/34084019/174425224-96969558-4fb8-4363-82f1-b3745001ce79.png">
+
 ### QF=30
 
 <img width="973" alt="image" src="https://user-images.githubusercontent.com/34084019/173720693-841541a9-e668-45d8-a753-900ff41397da.png">
