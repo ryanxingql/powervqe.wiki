@@ -168,6 +168,10 @@ I am working on it.
 
 ## RDN
 
+### QP=42
+
+<img width="987" alt="image" src="https://user-images.githubusercontent.com/34084019/174420686-5e45abb2-6552-4916-99e4-e2c1d10cee81.png">
+
 ### QP=37
 
 <img width="973" alt="image" src="https://user-images.githubusercontent.com/34084019/173262554-0eeb5fb8-c810-4a08-8e81-d4a56b1812ac.png">
