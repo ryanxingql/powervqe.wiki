@@ -68,6 +68,10 @@ I am working on it.
 
 <img width="987" alt="image" src="https://user-images.githubusercontent.com/34084019/174270032-e55ed0d1-2a84-461d-9339-74b10f4575d4.png">
 
+### QP=27
+
+<img width="987" alt="image" src="https://user-images.githubusercontent.com/34084019/174517243-f9a3274f-1807-4bb8-98d5-fda21ba6a9ff.png">
+
 ### QF=50
 
 <img width="985" alt="image" src="https://user-images.githubusercontent.com/34084019/172081168-b5339258-a632-4779-aee6-31be6cc95ed2.png">
