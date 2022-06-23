@@ -72,6 +72,10 @@ I am working on it.
 
 <img width="987" alt="image" src="https://user-images.githubusercontent.com/34084019/174270032-e55ed0d1-2a84-461d-9339-74b10f4575d4.png">
 
+### QP=32
+
+<img width="987" alt="image" src="https://user-images.githubusercontent.com/34084019/175192510-74b84cd8-b3b5-49b2-a70c-95f9994f46e3.png">
+
 ### QP=27
 
 <img width="987" alt="image" src="https://user-images.githubusercontent.com/34084019/174517243-f9a3274f-1807-4bb8-98d5-fda21ba6a9ff.png">
