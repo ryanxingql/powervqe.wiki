@@ -182,6 +182,14 @@ I am working on it.
 
 <img width="987" alt="image" src="https://user-images.githubusercontent.com/34084019/175487294-f3d0651a-fdb3-4828-9ee4-63babb1712ae.png">
 
+### QP=32
+
+<img width="987" alt="image" src="https://user-images.githubusercontent.com/34084019/176582048-86d0124a-6df6-4ab1-82ce-a8846644ebb5.png">
+
+### QP=27
+
+<img width="987" alt="image" src="https://user-images.githubusercontent.com/34084019/176582152-8dde93b9-0714-4089-a6d9-4274b763d765.png">
+
 ### QF=50
 
 <img width="985" alt="image" src="https://user-images.githubusercontent.com/34084019/172763919-9e2effa2-3cd9-459f-aa4e-4fc4d2793ee6.png">
