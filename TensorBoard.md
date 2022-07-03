@@ -178,6 +178,10 @@ I am working on it.
 
 ## RBQE
 
+### QP=42
+
+<img width="987" alt="image" src="https://user-images.githubusercontent.com/34084019/177022177-396f5d19-b81e-41dc-bc0f-2dc1221a18a9.png">
+
 ### QP=37
 
 <img width="987" alt="image" src="https://user-images.githubusercontent.com/34084019/175487294-f3d0651a-fdb3-4828-9ee4-63babb1712ae.png">
