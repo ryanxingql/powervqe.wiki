@@ -38,7 +38,9 @@ I forgot to record the validation PSNR of BasicVSR++ on the TensorBoard. Please 
 
 ## Overview
 
-I am working on it.
+### QF=20
+
+<img width="1244" alt="image" src="https://user-images.githubusercontent.com/34084019/177022219-9880526c-e07a-4657-88d4-c525b8034294.png">
 
 ## AR-CNN
 
