@@ -1,9 +1,5 @@
 # LDVv2 Dataset (QP equals 37)
 
-## Overview
-
-![image](https://user-images.githubusercontent.com/34084019/172869265-64324bcc-945e-4504-ad47-523434f1cf44.png)
-
 ## BasicVSR++
 
 I forgot to record the validation PSNR of BasicVSR++ on the TensorBoard. Please refer to the log file.
@@ -32,7 +28,7 @@ I forgot to record the validation PSNR of BasicVSR++ on the TensorBoard. Please 
 
 ## STDF
 
-![image](https://user-images.githubusercontent.com/34084019/172866862-0faac8c8-43c4-4c3a-8b6c-5036f62d609e.png)
+<img width="805" alt="image" src="https://user-images.githubusercontent.com/34084019/179337116-92ddee31-5718-48be-a198-03ceb2c57f0c.png">
 
 # DIV2K Dataset
 
