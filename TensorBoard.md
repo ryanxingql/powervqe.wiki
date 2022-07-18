@@ -76,6 +76,8 @@ I forgot to record the validation PSNR of BasicVSR++ on the TensorBoard. Please 
 
 ### QP=32
 
+<img width="803" alt="image" src="https://user-images.githubusercontent.com/34084019/179534766-f140c577-2b22-4f46-88cf-71a8de759648.png">
+
 ### QP=27
 
 <img width="803" alt="image" src="https://user-images.githubusercontent.com/34084019/179472010-9fb44b3c-e475-40af-971a-0c2ab8f1d782.png">
