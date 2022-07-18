@@ -32,40 +32,6 @@ I forgot to record the validation PSNR of BasicVSR++ on the TensorBoard. Please 
 
 # DIV2K Dataset
 
-## Overview
-
-### QP=42
-
-<img width="1156" alt="image" src="https://user-images.githubusercontent.com/34084019/177022391-54d17dab-8059-4308-8b46-902e56e410bb.png">
-
-### QP=37
-
-<img width="1156" alt="image" src="https://user-images.githubusercontent.com/34084019/177022400-21db1ff5-923b-47ad-afd0-dab2510fe12a.png">
-
-### QP=32
-
-<img width="1156" alt="image" src="https://user-images.githubusercontent.com/34084019/177022404-3ebf3295-6bb2-49f7-987e-243f99938047.png">
-
-### QP=27
-
-<img width="1156" alt="image" src="https://user-images.githubusercontent.com/34084019/177022413-cdd4147a-a5a0-40ff-aef6-6aad53efe54f.png">
-
-### QF=50
-
-<img width="1156" alt="image" src="https://user-images.githubusercontent.com/34084019/177022419-d17f0e4d-ce27-42ca-b6cb-25ab9b51082f.png">
-
-### QF=40
-
-<img width="1156" alt="image" src="https://user-images.githubusercontent.com/34084019/177022429-b74316de-c8cc-4745-a0ae-a8b816ba5f87.png">
-
-### QF=30
-
-<img width="1156" alt="image" src="https://user-images.githubusercontent.com/34084019/177022432-4ab91592-a335-4a86-bfff-587f7583888c.png">
-
-### QF=20
-
-<img width="1156" alt="image" src="https://user-images.githubusercontent.com/34084019/177022438-510baefb-0e54-4c2a-8760-e46dccbefecc.png">
-
 ## AR-CNN
 
 ### QP=42
@@ -104,35 +70,21 @@ I forgot to record the validation PSNR of BasicVSR++ on the TensorBoard. Please 
 
 ### QP=42
 
-<img width="987" alt="image" src="https://user-images.githubusercontent.com/34084019/175761896-0d94ee91-6e9f-4557-9d6a-d50dbbaa895a.png">
-
 ### QP=37
 
-<img width="987" alt="image" src="https://user-images.githubusercontent.com/34084019/174270032-e55ed0d1-2a84-461d-9339-74b10f4575d4.png">
+<img width="803" alt="image" src="https://user-images.githubusercontent.com/34084019/179437115-84ce7043-37e0-4459-a8bd-1b710f78f34b.png">
 
 ### QP=32
 
-<img width="987" alt="image" src="https://user-images.githubusercontent.com/34084019/175192510-74b84cd8-b3b5-49b2-a70c-95f9994f46e3.png">
-
 ### QP=27
-
-<img width="987" alt="image" src="https://user-images.githubusercontent.com/34084019/174517243-f9a3274f-1807-4bb8-98d5-fda21ba6a9ff.png">
 
 ### QF=50
 
-<img width="985" alt="image" src="https://user-images.githubusercontent.com/34084019/172081168-b5339258-a632-4779-aee6-31be6cc95ed2.png">
-
 ### QF=40
-
-<img width="973" alt="image" src="https://user-images.githubusercontent.com/34084019/173262237-2ebb92a4-894e-470b-aea7-a721d9ff8f84.png">
 
 ### QF=30
 
-<img width="980" alt="image" src="https://user-images.githubusercontent.com/34084019/173175180-411ee4ad-831e-478a-ab3e-a0a6e32d11fd.png">
-
 ### QF=20
-
-<img width="985" alt="image" src="https://user-images.githubusercontent.com/34084019/172763846-01bfa634-8328-4188-817a-f97b3dda04b1.png">
 
 ## DCAD
 
