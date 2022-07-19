@@ -94,6 +94,8 @@ I forgot to record the validation PSNR of BasicVSR++ on the TensorBoard. Please 
 
 ### QF=20
 
+<img width="803" alt="image" src="https://user-images.githubusercontent.com/34084019/179714470-def1e7d5-75ad-4448-8bb4-ff6a94f1127e.png">
+
 ## DCAD
 
 ### QP=42
